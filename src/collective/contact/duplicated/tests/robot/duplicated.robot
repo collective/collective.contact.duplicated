@@ -51,7 +51,7 @@ The merge page is open
 
 The kept content is
     [Arguments]  ${path}
-    Location should be  ${DIRECTORY_URL}/${path}
+    Wait until location is  ${DIRECTORY_URL}/${path}
 
 The content is removed
     [Arguments]  ${path}

@@ -15,6 +15,8 @@ Changelog
   [chris-adam]
 - Dropped Python 3.10: Plone 6.2 dev constraints (Zope 6.3) require Python 3.11.
   [chris-adam]
+- Waited for the redirect after a merge in the robot tests (flaky on CI).
+  [chris-adam]
 
 
 0.6 (2022-08-19)
