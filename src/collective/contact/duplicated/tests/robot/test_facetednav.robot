@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  "Merge duplicated" batch action of the collective.contact.facetednav faceted directory.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  duplicated.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

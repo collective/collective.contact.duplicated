@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Merge duplicated contacts of a directory (merge-contacts and merge-contacts-apply views).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  duplicated.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers
