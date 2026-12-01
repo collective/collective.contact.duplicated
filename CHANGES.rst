@@ -13,6 +13,8 @@ Changelog
   [chris-adam]
 - Dropped support for Plone versions below 6.2.
   [chris-adam]
+- Dropped Python 3.10: Plone 6.2 dev constraints (Zope 6.3) require Python 3.11.
+  [chris-adam]
 
 
 0.6 (2022-08-19)
